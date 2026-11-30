@@ -1,0 +1,8 @@
+DEMO ENGINEERING SYLLABUS — DIGITAL LOGIC DESIGN
+Module 1: Number systems, Boolean algebra, logic gates, and Boolean expression simplification.
+Module 2: Registers, shift registers, ripple counters, and synchronous counters.
+A register is a group of flip-flops used to store binary information.
+A shift register stores binary data and shifts it one position left or right on each clock pulse.
+A ripple counter is an asynchronous counter in which the output of one flip-flop triggers the next flip-flop.
+A synchronous counter uses a common clock signal for all flip-flops.
+This is fictional demonstration content. Replace it with your institution's approved syllabus.
